@@ -1,0 +1,419 @@
+```html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BRO ZA BRO BOXING CLUB</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#000;
+color:#fff;
+overflow-x:hidden;
+}
+
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#d4af37;
+}
+
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.7);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+padding:20px;
+}
+
+.logo{
+font-size:90px;
+font-weight:900;
+letter-spacing:5px;
+text-transform:uppercase;
+}
+
+.subtitle{
+font-size:24px;
+margin-top:20px;
+color:#d4af37;
+}
+
+.btn{
+display:inline-block;
+padding:16px 40px;
+margin:15px;
+border:2px solid #d4af37;
+color:#fff;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#d4af37;
+color:#000;
+transform:translateY(-5px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:48px;
+margin-bottom:60px;
+color:#d4af37;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.stat{
+background:#111;
+padding:40px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+}
+
+.stat:hover{
+transform:translateY(-10px);
+}
+
+.stat h2{
+font-size:50px;
+color:#d4af37;
+}
+
+.stat p{
+margin-top:10px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text{
+font-size:18px;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.price-card{
+background:#111;
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+.price-card h3{
+font-size:28px;
+color:#d4af37;
+}
+
+.price{
+font-size:48px;
+margin:20px 0;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#d4af37;
+text-decoration:none;
+}
+
+footer{
+padding:40px;
+background:#111;
+text-align:center;
+color:#888;
+}
+
+.animate{
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:900px){
+
+.logo{
+font-size:50px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.title{
+font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+<video autoplay muted loop>
+<source src="boxing.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1 class="logo">BRO ZA BRO</h1>
+
+<p class="subtitle">
+BOXING CLUB • ДНІПРО
+</p>
+
+<a href="#contact" class="btn">Записатися</a>
+
+<a href="https://www.instagram.com/bro_za_bro_dp/" class="btn">
+Instagram
+</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title animate">Наші результати</h2>
+
+<div class="stats">
+
+<div class="stat animate">
+<h2>2500+</h2>
+<p>Підписників</p>
+</div>
+
+<div class="stat animate">
+<h2>267+</h2>
+<p>Публікацій</p>
+</div>
+
+<div class="stat animate">
+<h2>100+</h2>
+<p>Спортсменів</p>
+</div>
+
+<div class="stat animate">
+<h2>24/7</h2>
+<p>Підтримка</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title animate">Про клуб</h2>
+
+<div class="about">
+
+<img src="trainer.jpg">
+
+<div class="about-text animate">
+
+BRO ZA BRO BOXING CLUB — сучасний боксерський клуб у Дніпрі.
+
+Тренування для дітей та дорослих.
+
+Підготовка до змагань.
+
+Розвиток сили, витривалості та характеру.
+
+Індивідуальний підхід до кожного спортсмена.
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title animate">Галерея</h2>
+
+<div class="gallery">
+
+<img src="gym1.jpg">
+<img src="gym2.jpg">
+<img src="gym3.jpg">
+<img src="gym4.jpg">
+<img src="gym5.jpg">
+<img src="gym6.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title animate">Абонементи</h2>
+
+<div class="pricing">
+
+<div class="price-card animate">
+<h3>Діти</h3>
+<div class="price">1200₴</div>
+<p>8 тренувань</p>
+</div>
+
+<div class="price-card animate">
+<h3>Дорослі</h3>
+<div class="price">1500₴</div>
+<p>12 тренувань</p>
+</div>
+
+<div class="price-card animate">
+<h3>Персональні</h3>
+<div class="price">від 400₴</div>
+<p>1 заняття</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title animate">Контакти</h2>
+
+<div class="contact animate">
+
+<p>📍 Дніпро</p>
+
+<p>🥊 BRO ZA BRO BOXING CLUB</p>
+
+<p>
+<a href="https://www.instagram.com/bro_za_bro_dp/">
+Instagram
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2025 BRO ZA BRO BOXING CLUB
+
+</footer>
+
+<script>
+
+const elements=document.querySelectorAll('.animate');
+
+window.addEventListener('scroll',()=>{
+
+elements.forEach(el=>{
+
+const pos=el.getBoundingClientRect().top;
+
+if(pos<window.innerHeight-100){
+
+el.classList.add('show');
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
+```
